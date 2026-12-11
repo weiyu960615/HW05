@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<!-- 宣告使用 HTML5；DOCTYPE 是文件類型宣告，不需要結束標籤。 -->
+<html lang="zh-Hant">
+<!-- html 包住整份文件；lang="zh-Hant" 表示主要使用繁體中文，有助於搜尋引擎與螢幕閱讀器判讀語言。 -->
+<head>
+    <!-- head 放網頁中繼資料與 SEO 資訊；這些資訊不會直接成為頁面中的報導文字。 -->
+    <meta charset="UTF-8">
+    <!-- UTF-8 可正確處理中文；meta 是空元素，不寫結束標籤。 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- viewport 讓行動裝置使用裝置寬度；注意這不會讓固定寬度（如 width="480"）的圖片或媒體自動縮放。 -->
+    <meta name="description" content="走進東協廣場與舊城街區，認識小東南亞、綠川水岸與異國風情，透過清單、表格、照片、影片和地圖閱讀城市故事。">
+    <!-- description 提供網頁摘要；author 標示作者姓名。 -->
+    <meta name="author" content="陳薇予">
+    <meta name="robots" content="index, follow">
+    <!-- robots 指示搜尋引擎索引本頁並追蹤連結（本機檔案不會因此自動被收錄）。 -->
+
+    <!-- Open Graph 分享資訊，供社群平台預覽使用；canonical 與 og:url 須等正式公開網址上線後再補上。 -->
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:title" content="東協廣場報導｜台中城裡的小東南亞">
+    <meta property="og:description" content="從綠川水岸到異國街巷，認識東協廣場的多元文化、散步順序、景點比較、影音報導與位置地圖。">
+    <meta property="og:image" content="https://travel.taichung.gov.tw/image/31543/1024x768">
+    <meta property="og:image:alt" content="台中東協廣場外觀與街區景觀照片">
+
+    <title>東協廣場報導｜台中城裡的小東南亞</title>
+    <!-- title 顯示在瀏覽器分頁；與 body 中的 h1 主標題用途不同。 -->
+</head>
+
+<body>
+    <!--
+        第五次作業：一頁式東協廣場報導的 HTML5 語意結構（學號：D1483966）。
+        本作業僅使用純 HTML，不加入 style 標籤、style 屬性、外部 CSS、JavaScript 或事件屬性。
+        註解使用「小於符號、驚嘆號、兩個連字號」開始，並以兩個連字號及大於符號結束。
+        使用一致的四個空格縮排；成對標籤都明確寫出結束標籤；meta、img、br、hr 不寫結束標籤。
+    -->
+
+    <!-- header 是頁首區塊，包含本頁主標題、副標、作者與日期；id="top" 是下方「回到頁首」連結的目的地。 -->
+    <header id="top">
+        <!-- h1 是本頁主標題，全頁只使用一個；h2、h3 依內容階層選用。 -->
+        <h1>東協廣場：台中城裡的小東南亞</h1>
+        <p>從綠川水岸到異國街巷，一起閱讀台中的城市記憶。</p>
+        <!-- time 的 datetime 以標準日期格式提供機器可讀的日期。 -->
+        <p>作者：陳薇予｜報導更新日期：<time datetime="2026-12-11">2026 年 12 月 11 日</time></p>
+        <p><small>本文為資料整理型教學報導，非現場採訪紀錄，現場營業與開放狀況請以最新公告為準。</small></p>
+    </header>
+
+    <!-- nav 表示導覽區；href="#名稱" 會跳到本頁對應章節或補充區塊的唯一 id。 -->
+    <nav aria-label="報導目錄">
+        <h2>報導目錄</h2>
+        <ul>
+            <li><a href="#intro">東協簡介</a></li>
+            <li><a href="#highlights">景點特色與散步順序</a></li>
+            <li><a href="#table">景點比較表</a></li>
+            <li><a href="#photo">東協廣場照片</a></li>
+            <li><a href="#video">影音報導</a></li>
+            <li><a href="#map">位置地圖與地址</a></li>
+            <li><a href="#tip">走讀補充提醒</a></li>
+            <li><a href="#sources">資料來源</a></li>
+        </ul>
+    </nav>
+
+    <!-- hr 表示內容主題的分隔，也是沒有結束標籤的空元素；不用大量 br 製造間距。 -->
+    <hr>
+
+    <!-- main 包住本頁主要內容；全頁只有一個 main，且不可放在 header、nav、aside 或 footer 中。 -->
+    <main>
+        <!-- article 表示可獨立閱讀與分享的完整專題報導。 -->
+        <article aria-label="東協廣場專題報導">
+            <!-- section 將報導分成有標題的章節；同一頁中的 id 不可重複。 -->
+            <section id="intro">
+                <h2>一、東協簡介</h2>
+                <!-- p 表示段落；strong 強調重要資訊；mark 標示本篇閱讀焦點。 -->
+                <p>
+                    東協廣場位於台中市舊城中心，前身為<strong>第一市場（第一廣場）</strong>，隨著移工與新住民的聚落發展，成為感受東南亞異國文化與歷史變遷的重要地點。周邊結合綠川水岸步道、東南亞超市與道地美食攤位，讓人能在台中生活中體驗說走就走的<mark>微出國氛圍</mark>。
+                </p>
+                <p>
+                    區內最具代表性的特色是多元文化匯聚的「<strong>小東南亞</strong>」街區。無論是周邊的綠川河岸風光，還是大樓內豐富的異國商店，這裡交織出台中獨特的包容與熱情。
+                </p>
+                <p>
+                    從綠川水岸的輕快漫步到東協廣場的美味探索，台中就像一份充滿驚喜的異國旅遊筆記。本篇以景點整理與建議散步順序，介紹這座充滿異國風情的舊城地標。
+                </p>
+                <!-- br 僅用於同段文字中需要的換行；不要用很多 br 製造間距。 -->
+                <p>東協地址：臺中市中區繼光里綠川西街135號。<br>閱讀重點：異國文化、綠川水岸、東南亞美食與微出國體驗。</p>
+            </section>
+
+            <section id="highlights">
+                <h2>二、景點特色與散步順序</h2>
+                <h3>值得留意的三個特色</h3>
+                <!-- ul 是無序清單；li 是個別項目，適合不分先後的特色資訊。 -->
+                <ul>
+                    <li><strong>多元文化：</strong>東協廣場匯聚了泰國、越南、印尼等多元東南亞文化與商品。</li>
+                    <li><strong>水岸風景：</strong>綠川水岸與舊城街道交織出新舊共融的景觀魅力。</li>
+                    <li><strong>異國美食：</strong>周邊與大樓內的道地小吃，提供最直接的舌尖體驗。</li>
+                </ul>
+
+                <h3>建議散步順序</h3>
+                <p>以下是本報導規劃的散步建議，並非官方指定路線。</p>
+                <!-- ol 是有序清單；瀏覽器會依 li 的排列產生有先後順序的編號。 -->
+                <ol>
+                    <li>漫步綠川水岸：感受舊城區的水岸風光與歷史街景。</li>
+                    <li>走進東協廣場：探索異國超市，採購獨特的東南亞零食與生活用品。</li>
+                    <li>走訪周邊巷弄：品嚐熱騰騰的道地泰式酸辣湯或東南亞特色美食。</li>
+                    <li>沿途快閃紀錄：拍照打卡、享受微出國的異國氛圍。</li>
+                </ol>
+            </section>
+
+            <section id="table">
+                <h2>三、景點比較表</h2>
+                <!--
+                    table 用於呈現結構化資料，不用來排版整個網頁。
+                    本作業依規範保留 border="1" 呈現有框表格；caption 是表格標題，放在 table 內最前面。
+                -->
+                <table border="1">
+                    <caption>台中東協廣場三處景點的特色與觀察重點</caption>
+                    <!-- thead 包住表頭；tr 是一橫列；th 是標題儲存格。 -->
+                    <thead>
+                        <tr>
+                            <!-- scope="col" 表示這個 th 是整欄的標題。 -->
+                            <th scope="col">景點名稱</th>
+                            <th scope="col">主要特色</th>
+                            <th scope="col">建議觀察重點</th>
+                        </tr>
+                    </thead>
+                    <!-- tbody 包住資料列；td 是一般資料儲存格。 -->
+                    <tbody>
+                        <tr>
+                            <!-- scope="row" 表示這個 th 是本列的標題。 -->
+                            <th scope="row">東協廣場</th>
+                            <td>匯聚多元東南亞商品的文化地標</td>
+                            <td>異國超市商品與大樓空間的文化融合</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">綠川水岸</th>
+                            <td>貫穿舊城區的親水景觀步道</td>
+                            <td>河岸綠化景觀與周邊街巷風貌</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">異國美食街</th>
+                            <td>提供道地泰國、越南等南洋料理</td>
+                            <td>傳統道地食材與異國餐飲文化</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section id="photo">
+                <h2>四、東協廣場照片</h2>
+                <!-- figure 將圖片與圖說組成一個獨立單元；figcaption 是圖說與來源說明。 -->
+                <figure>
+                    <!--
+                        img 是空元素，不寫結束標籤。
+                        src 指定圖片網址；alt 具體描述照片內容；width 控制顯示寬度為 480 像素。
+                    -->
+                    <img
+                        src="https://travel.taichung.gov.tw/image/31543/1024x768"
+                        alt="台中東協廣場大樓外觀與周邊舊城街道景觀"
+                        width="480">
+                    <figcaption>
+                        東協廣場是台中火車站附近的重要地標。
+                        圖片來源：<a href="https://travel.taichung.gov.tw/zh-tw/attractions/intro/73" target="_blank" rel="noopener noreferrer">大玩台中景點頁（另開分頁）</a>。
+                    </figcaption>
+                </figure>
+            </section>
+
+            <section id="video">
+                <h2>五、影音報導</h2>
+                <p>透過下方影片認識東協廣場的異國風情，再比較影片畫面與本文介紹的景點。</p>
+                <!--
+                    iframe 將 YouTube 播放器嵌入本頁，需要明確的結束標籤。
+                    src 必須使用 /embed/影片ID 格式；已移除過時的 frameborder 屬性以維持純 HTML5 規範。
+                    直接以 file:// 開啟本機檔案時，YouTube 可能因缺少 HTTP Referer 出現錯誤 153，請使用本機 HTTP 伺服器預覽。
+                -->
+                <iframe
+                    width="480"
+                    height="270"
+                    src="https://www.youtube.com/embed/luI6Fb2seRQ"
+                    title="東協廣場介紹影片"
+                    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+                <!-- a 提供一般影片連結；target="_blank" 另開分頁，rel 保護開啟新頁面的安全性。 -->
+                <p>
+                    若播放器無法播放，請
+                    <a href="https://youtu.be/luI6Fb2seRQ?si=8FihSr5tWSD3emZX" target="_blank" rel="noopener noreferrer">在 YouTube 觀看東協廣場介紹影片（另開分頁）</a>。
+                </p>
+                <!-- details 與 summary 提供原生的收折提醒功能，不需撰寫 JavaScript。 -->
+                <details>
+                    <summary>本機預覽播放器
